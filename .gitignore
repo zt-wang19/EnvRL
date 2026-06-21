@@ -1,0 +1,115 @@
+# Python bytecode and extension artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Build and packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+tmp/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+
+# Python tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.cache/
+
+# Virtual environments and local Python selection
+.venv/
+.venv-*/
+venv/
+env/
+ENV/
+.python-version
+
+# IDE, editor, and OS files
+.idea/
+.vscode/
+.DS_Store
+*.swp
+.spyderproject
+.ropeproject
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.local_proxy.sh
+rjob_proxy.sh
+local_settings.py
+
+# Experiment outputs
+checkpoints/
+**/checkpoints/
+outputs/
+**/outputs/
+logs/
+log/
+*.log
+*.out
+swanlog/
+wandb/
+debug_data/
+runs/
+legacy/runs/
+
+# Data and generated datasets
+data/
+dataset/
+*.parquet
+wget-log
+**/wget-log
+
+# Model checkpoints and large binary bundles
+*.pt
+*.ckpt
+*.safetensors
+*.tar
+*.tar.gz
+*.zip
+
+# Documentation/build outputs
+docs/_build/
+**/_build/
+target/
+
+# Framework-specific local artifacts
+instance/
+.webassets-cache
+.scrapy/
+celerybeat-schedule
+.tmp
+*ports
+*.pid
+*.lock.tmp
+playground/
+**/playground/
+
+# Root-level source export; canonical README assets live under assets/.
+/main-method.pdf
+
+legacy/
+.codex
